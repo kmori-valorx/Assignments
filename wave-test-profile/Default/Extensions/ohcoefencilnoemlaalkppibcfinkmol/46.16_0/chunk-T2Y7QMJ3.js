@@ -1,1 +1,0 @@
-import{if as p}from"./chunk-MMV7AJKW.js";import{cc as i}from"./chunk-DESBNMHL.js";var a=(()=>{class t{transform(r,e){return p(r,e)}static{this.\u0275fac=function(e){return new(e||t)}}static{this.\u0275pipe=i({name:"interpolate",type:t,pure:!0})}}return t})();export{a};

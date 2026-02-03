@@ -1,1 +1,0 @@
-import{Sb as e,bc as m,dc as n,kc as f,v as r}from"./chunk-MMV7AJKW.js";import{Aa as i,ac as t}from"./chunk-DESBNMHL.js";var M=(()=>{class o{static{this.\u0275fac=function(l){return new(l||o)}}static{this.\u0275mod=t({type:o})}static{this.\u0275inj=i({providers:[m,f],imports:[r,e,n]})}}return o})();export{M as a};

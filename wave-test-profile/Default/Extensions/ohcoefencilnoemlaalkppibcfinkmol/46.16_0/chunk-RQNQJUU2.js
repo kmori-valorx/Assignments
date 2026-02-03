@@ -1,1 +1,0 @@
-import{ii as o}from"./chunk-MMV7AJKW.js";import{cc as i}from"./chunk-DESBNMHL.js";var p=(()=>{class e{transform(t,r){return o(t,r)}static{this.\u0275fac=function(r){return new(r||e)}}static{this.\u0275pipe=i({name:"localeNumber",type:e,pure:!0})}}return e})();export{p as a};
