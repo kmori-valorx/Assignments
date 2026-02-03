@@ -1,0 +1,33 @@
+{
+   "action": {
+      "default_icon": "assets/images/Valorx128_QA.png",
+      "default_title": "Click to open Valorx Wave for Salesforce"
+   },
+   "background": {
+      "service_worker": "backgroundPage.js"
+   },
+   "content_scripts": [ {
+      "js": [ "startButton.js", "contentPage.js" ],
+      "matches": [ "https://*.salesforce.com/*", "https://*.visual.force.com/*", "https://*.lightning.force.com/*", "https://*.cloudforce.com/*", "https://*.visualforce.com/*" ]
+   } ],
+   "description": "Bring powerful spreadsheet capabilities to your Salesforce experience.",
+   "externally_connectable": {
+      "matches": [ "*://localhost/*", "https://*.valorx.com/*", "https://vlrx.netlify.app/*", "https://stage--vlrx.netlify.app/*", "http://127.0.0.1:8080/*", "http://localhost:4200/" ]
+   },
+   "host_permissions": [ "https://*.salesforce.com/*", "https://*.force.com/*", "https://*.cloudforce.com/*", "https://*.visualforce.com/*", "https://*.valorx.com/*" ],
+   "icons": {
+      "128": "assets/images/Valorx128_QA.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiUL/ap63ZZBiGpvjUBo74fvevrfoEaMdZR7xwy4an5vRyJa1rltdxbeYIMlVUQJ+5jGmrjh6GVGWFiOJwzh124bdZBWKNew/DyWD9BBR6aBRr/MDVAY0lz/e7XgwfpG+eO6LGbbkjUySNNRwJGnB1B3sUfQYJId63CoAjUGGs6O15q3MbUgVhDs1e+ZY8iY9pemKmMeZ03Dja1ZiZGxDRTaBwDY09JuZ9YDdhHfHwyfxj4SVc1kDipWo0DwXBuKwEXaTkqNaf0umQEMPBxgdZ/OljO73mLl5Tibqu2gHhPSGPtfbzL6yfQqtfR9BeHmP2xiO09wO3L235x4YIiM2ywIDAQAB",
+   "manifest_version": 3,
+   "name": "Valorx Wave for Salesforce (QA)",
+   "optional_host_permissions": [ "https://*.my.site.com/*" ],
+   "permissions": [ "cookies", "storage", "alarms", "unlimitedStorage" ],
+   "short_name": "Valorx Wave for Salesforce (QA)",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "46.16",
+   "web_accessible_resources": [ {
+      "matches": [ "https://*.salesforce.com/*", "https://*.visual.force.com/*", "https://*.lightning.force.com/*", "https://*.cloudforce.com/*", "https://*.visualforce.com/*" ],
+      "resources": [ "index.html" ]
+   } ]
+}

@@ -1,0 +1,14 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Logo">
+<g id="Group 55378">
+<circle id="Ellipse 926" cx="24" cy="24" r="21" fill="url(#paint0_linear_20097_95643)"/>
+<path id="Vector" fill-rule="evenodd" clip-rule="evenodd" d="M10.35 14.5508H17.3508L23.2531 24.4429H16.1891L10.35 14.5508ZM37.65 14.5508H30.6495L24.4806 24.8893V36.8604L37.65 14.5508Z" fill="white"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_20097_95643" x1="0.899999" y1="15.075" x2="61.275" y2="49.2" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF5CEA"/>
+<stop offset="0.926351" stop-color="#8221EA"/>
+</linearGradient>
+</defs>
+</svg>

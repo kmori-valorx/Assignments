@@ -1,0 +1,14 @@
+<svg width="22" height="23" viewBox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="11.187" cy="11.6782" r="10.729" fill="url(#paint0_linear_10116_66745)"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M8.04884 6.59375C8.35747 6.59375 8.60767 6.84394 8.60767 7.15257V15.4511C8.60767 15.7597 8.35747 16.0099 8.04884 16.0099C7.74021 16.0099 7.49002 15.7597 7.49002 15.4511V7.15257C7.49002 6.84394 7.74021 6.59375 8.04884 6.59375Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M10.0787 14.3424C10.2889 14.5684 10.276 14.922 10.05 15.1321L8.45733 16.613C8.2442 16.8112 7.91467 16.8126 7.69983 16.6163L6.07925 15.1354C5.85141 14.9272 5.83549 14.5738 6.04368 14.3459C6.25188 14.1181 6.60535 14.1022 6.83318 14.3104L8.07351 15.4438L9.28892 14.3136C9.51494 14.1035 9.86853 14.1163 10.0787 14.3424Z" fill="white"/>
+<rect x="10.2283" y="12.7812" width="6.1875" height="1.375" rx="0.6875" transform="rotate(-90 10.2283 12.7812)" fill="white"/>
+<rect x="12.665" y="12.7812" width="6.1875" height="1.375" rx="0.6875" transform="rotate(-90 12.665 12.7812)" fill="white"/>
+<rect x="15.1018" y="12.7812" width="6.1875" height="1.375" rx="0.6875" transform="rotate(-90 15.1018 12.7812)" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_10116_66745" x1="11.187" y1="0.949219" x2="11.187" y2="22.4072" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6765F1"/>
+<stop offset="1" stop-color="#B550E0"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,23 @@
+<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Nav-icons" clip-path="url(#clip0_10567_59634)">
+<g id="vuesax/bold/cloud">
+<g id="cloud">
+<path id="Vector" d="M18.9348 10.8357C18.6965 10.0474 18.3023 9.35991 17.7798 8.80075C17.1107 8.03991 16.2215 7.51741 15.2223 7.28825C14.7182 4.99658 13.3065 3.34658 11.299 2.73241C9.11734 2.05408 6.58734 2.71408 5.00151 4.37325C3.60818 5.83075 3.14984 7.83825 3.69068 9.97408C1.85734 10.4232 0.949844 11.9541 0.84901 13.4116C0.839844 13.5124 0.839844 13.6041 0.839844 13.6957C0.839844 15.4191 1.96734 17.3532 4.47901 17.5366H13.994C15.2957 17.5366 16.5423 17.0507 17.4957 16.1799C18.9898 14.8691 19.5398 12.8249 18.9348 10.8357Z" stroke="url(#paint0_linear_10567_59634)" stroke-width="1.63526"/>
+<path id="Vector 261" d="M10.0039 7.25L12.7539 10.0705M10.0039 7.25L7.25391 10.0705M10.0039 7.25V14.5833" stroke="url(#paint1_linear_10567_59634)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_10567_59634" x1="10.0081" y1="2.46875" x2="10.0081" y2="17.5366" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CE66F6"/>
+<stop offset="1" stop-color="#7316EF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_10567_59634" x1="10.0039" y1="7.25" x2="10.0039" y2="14.5833" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CE66F6"/>
+<stop offset="1" stop-color="#7316EF"/>
+</linearGradient>
+<clipPath id="clip0_10567_59634">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>

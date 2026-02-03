@@ -1,0 +1,1 @@
+import{li as a}from"./chunk-MMV7AJKW.js";import{cc as i}from"./chunk-DESBNMHL.js";var c=(()=>{class e{transform(r,t,o,n){return a(r,t,n,o,!0)}static{this.\u0275fac=function(t){return new(t||e)}}static{this.\u0275pipe=i({name:"dateLocaleTimezone",type:e,pure:!0})}}return e})();export{c as a};

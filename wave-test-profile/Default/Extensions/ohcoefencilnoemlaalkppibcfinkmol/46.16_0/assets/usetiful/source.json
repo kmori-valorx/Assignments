@@ -1,0 +1,600 @@
+{
+  "tours": [
+    {
+      "id": 50442,
+      "objectPriority": 1,
+      "name": "Views Tour",
+      "targets": [
+        {
+          "url": "record-list\/listViews",
+          "type": "address-simple"
+        }
+      ],
+      "trigger": {
+        "type": "once-then-manual"
+      },
+      "autoplay": true,
+      "showEverytime": false,
+      "button": true,
+      "buttonLabel": "Views Tour",
+      "rememberLastStep": false,
+      "progress": false,
+      "progressType": 1,
+      "targetOperator": 0,
+      "updatedAt": "1720445328",
+      "steps": [
+        {
+          "id": 670514,
+          "name": "01J297RJRV1XFCG8QHAZY4S1SA",
+          "type": "delay",
+          "title": "Delay to Start",
+          "delay": 1
+        },
+        {
+          "id": 646307,
+          "name": "01HWAD18ZAB1QGQSB3F7RFSNKJ",
+          "title": "View Selector",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<p>Choose a Standard Salesforce view or Build your own.<\/p>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "jO08B",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "ow1DD",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "trigger": {
+            "url": "",
+            "type": "custom",
+            "element": "view-selector-tab",
+            "loop": "3",
+            "name": "startViewsTour",
+            "eventName": ""
+          },
+          "customStyle": {
+            "classes": "",
+            "width": ""
+          },
+          "highlight": true,
+          "positionType": "element",
+          "position": "bottom",
+          "progressOnClick": "button",
+          "element": "view-selector"
+        },
+        {
+          "id": 646311,
+          "name": "01HWAD4VFYEGJXD26AQ12MR8FF",
+          "title": "Filters",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<p>Apply filters to enhance your views and focus on key records.<\/p>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "EE5dA",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "ow1DD",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "highlight": true,
+          "positionType": "element",
+          "position": "bottom",
+          "progressOnClick": "button",
+          "element": ".toolbox__tool-btn--filter"
+        },
+        {
+          "id": 646319,
+          "name": "01HWAF3YRTRM13W7TPXEAV7HZ8",
+          "title": "Conditional Formatting",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<p>Apply colors to your picklist values and see the magic \ud83c\udf08<\/p>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "EE5dA",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "gWVOY",
+              "value": "Try now",
+              "type": "jump",
+              "styleType": "Secondary",
+              "to": 646444
+            },
+            {
+              "id": "ow1DD",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "highlight": true,
+          "positionType": "element",
+          "position": "bottom",
+          "progressOnClick": "button",
+          "element": ".toolbox__tool-btn--condition"
+        },
+        {
+          "id": 646321,
+          "name": "01HWAF41FA3D82D7WS2JAXSHXY",
+          "title": "Group",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<p>Group records to gain clearer insights \ud83d\udd0d<\/p>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "EE5dA",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "ow1DD",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "customStyle": {
+            "classes": "",
+            "width": ""
+          },
+          "highlight": true,
+          "positionType": "element",
+          "position": "bottom",
+          "progressOnClick": "button",
+          "element": ".toolbox__tool-btn--group"
+        },
+        {
+          "id": 646320,
+          "name": "01HWAF40A3FRHXDEVY7XZ3STFZ",
+          "title": "Mass Modifier",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<p>Apply bulk editing like excel or select records to change the values.<\/p>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "EE5dA",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "ow1DD",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "highlight": true,
+          "positionType": "element",
+          "position": "bottom",
+          "progressOnClick": "button",
+          "element": ".toolbox__tool-btn--modifier"
+        },
+        {
+          "id": 646357,
+          "name": "01HWAG71KPQWB0MBTQJERC50FV",
+          "title": "Header Actions",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<p>You can perform multiple actions here.<\/p>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "EE5dA",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "ow1DD",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "highlight": true,
+          "positionType": "element",
+          "position": "bottom",
+          "progressOnClick": "button",
+          "element": ".header-action-menu"
+        },
+        {
+          "id": 670520,
+          "name": "01J29836TYD6DBBYHW2CTV9FSD",
+          "type": "triggerEvent",
+          "title": "Show Expand Icon",
+          "element": "",
+          "eventType": "jsEvent",
+          "webhookUrl": "",
+          "eventName": "showExpandIcon",
+          "eventContent": "",
+          "webhookSettings": null,
+          "webhookId": null
+        },
+        {
+          "id": 646420,
+          "name": "01HWAKJJZ2X57JHRPYN7YS4QDX",
+          "title": "Expand Record",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<p>You can have a detailed view of record by clicking here.<\/p>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "MFd8D",
+              "value": "May be later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            }
+          ],
+          "highlight": true,
+          "positionType": "element",
+          "position": "right",
+          "progressOnClick": "element",
+          "element": ".expand-btn",
+          "runDefaults": true
+        },
+        {
+          "id": 670521,
+          "name": "01J298CYTQAVC7E66BCK0FVHSJ",
+          "type": "triggerEvent",
+          "title": "Hide Expand Icon",
+          "element": "",
+          "eventType": "jsEvent",
+          "webhookUrl": "",
+          "eventName": "hideExpandIcon",
+          "eventContent": "",
+          "webhookSettings": null,
+          "webhookId": null
+        },
+        {
+          "id": 649420,
+          "name": "01HX6NNN9XKY4MF7EEFSNTMY7G",
+          "type": "condition",
+          "title": "Condition 9",
+          "trigger": {
+            "url": "",
+            "type": "tag",
+            "element": "",
+            "tag": "someTag",
+            "value": "bingo",
+            "operator": "tag-exact"
+          },
+          "actions": [
+            {
+              "id": "SihSQ",
+              "value": "Close",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "11nJK",
+              "value": "Close",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            }
+          ]
+        },
+        {
+          "id": 646444,
+          "name": "01HWANX266Y3CSRF2400RRMKJN",
+          "type": "triggerEvent",
+          "title": "Open Conditional Formatting",
+          "element": "",
+          "eventType": "jsEvent",
+          "webhookUrl": "",
+          "eventName": "openConditionalFormatting",
+          "eventContent": "",
+          "webhookSettings": null,
+          "webhookId": null
+        }
+      ],
+      "theme": "https:\/\/www.usetiful.com\/theme\/valorx-wave-h1csu.css",
+      "themeSlug": "valorx-wave-h1csu"
+    },
+    {
+      "id": 50439,
+      "objectPriority": 1,
+      "name": "Home Tour",
+      "targets": [
+        {
+          "url": "\/dashboard",
+          "type": "address-simple"
+        }
+      ],
+      "trigger": {
+        "type": "once-then-manual"
+      },
+      "autoplay": true,
+      "showEverytime": false,
+      "button": true,
+      "buttonLabel": "Home Tour",
+      "rememberLastStep": false,
+      "progress": false,
+      "progressType": 1,
+      "targetOperator": 0,
+      "updatedAt": "1720443496",
+      "steps": [
+        {
+          "id": 652909,
+          "name": "01HXZZMJRJCNPNQN80GXJPATF7",
+          "title": "Release Annoncement",
+          "publicTitle": false,
+          "type": "modal",
+          "content": "<p><img style=\"width: 100%;\" src=\"https:\/\/www.usetiful.com\/build\/images\/app\/templates\/news.png\" alt=\"\" width=\"\" height=\"\" \/><\/p>\n<h3 style=\"text-align: center;\"><strong>Product Tour is out!<\/strong><\/h3>\n<p style=\"padding: 24px;\"><span style=\"font-family: sans-serif;\">In the last few months, we have been tirelessly working to improve our product and we believe that new features will help you enjoy your experience even more. Check it out!<\/span><\/p>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "Ei2KN",
+              "value": "Explore",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "positioning": {
+            "position": "center",
+            "coordinates": {
+              "top": 100,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "fixed": false
+          },
+          "customStyle": {
+            "classes": "",
+            "width": 500
+          }
+        },
+        {
+          "id": 646258,
+          "name": "73eebee6-cccc-4bb9-a726-7a410eefb503",
+          "title": "Dashboard",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<div style=\"display: flex; align-items: center;\">\n<div style=\"width: 30%;\"><img src=\"assets\/usetiful\/gifs\/dashboard.gif\" alt=\"\" width=\"90\" height=\"90\" \/><\/div>\n<div style=\"width: 70%; text-align: left;\">\n<p style=\"font-size: 18px; font-weight: bold; margin-bottom: 5px;\">Hi, {userName}\ud83c\udf89<\/p>\n<p style=\"font-size: 14px;\">Choose a common object or search for any custom object from your Salesforce org.<\/p>\n<\/div>\n<\/div>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "x0OCb",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "SLaJj",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "customStyle": {
+            "classes": "",
+            "width": "450"
+          },
+          "highlight": true,
+          "positionType": "element",
+          "position": "right",
+          "progressOnClick": "button",
+          "element": "#item--home"
+        },
+        {
+          "id": 646269,
+          "name": "01HWAAMMZVA9SH8W1BZJ7QFKVJ",
+          "title": "View Selector",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<div style=\"display: flex; align-items: center;\">\n<div style=\"width: 30%;\"><img src=\"assets\/usetiful\/gifs\/view.gif\" alt=\"\" width=\"90\" height=\"90\" \/><\/div>\n<div style=\"width: 70%; text-align: left;\">\n<p style=\"font-size: 18px; font-weight: bold; margin-bottom: 5px;\">Pick a View<\/p>\n<p style=\"font-size: 14px;\">Select a view and enjoy the spreadsheet experience.<\/p>\n<\/div>\n<\/div>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "x0OCb",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "SLaJj",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "customStyle": {
+            "classes": "",
+            "width": "450"
+          },
+          "highlight": true,
+          "positionType": "element",
+          "position": "right",
+          "progressOnClick": "button",
+          "element": "#item--views"
+        },
+        {
+          "id": 646277,
+          "name": "01HWAAX7AM0DCQC6YV9QMHXT0Q",
+          "title": "Reports",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<div style=\"display: flex; align-items: center;\">\n<div style=\"width: 30%;\"><img src=\"assets\/usetiful\/gifs\/report.gif\" alt=\"\" width=\"90\" height=\"90\" \/><\/div>\n<div style=\"width: 70%; text-align: left;\">\n<p style=\"font-size: 18px; font-weight: bold; margin-bottom: 5px;\">Editable Reports<\/p>\n<p style=\"font-size: 14px;\">Select a Salesforce report- Map it- Create a Wave view- Enjoy bulk editing. Your report now becomes fully editable.<\/p>\n<\/div>\n<\/div>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "x0OCb",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "SLaJj",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "customStyle": {
+            "classes": "",
+            "width": "450"
+          },
+          "highlight": true,
+          "positionType": "element",
+          "position": "right",
+          "progressOnClick": "button",
+          "element": "#item--reports"
+        },
+        {
+          "id": 646273,
+          "name": "01HWAAQQ4TMGYTT7CX5ZZJF877",
+          "title": "Smart Import",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<div style=\"display: flex; align-items: center;\">\n<div style=\"width: 30%;\"><img src=\"assets\/usetiful\/gifs\/import.gif\" alt=\"\" width=\"90\" height=\"90\" \/><\/div>\n<div style=\"width: 70%; text-align: left;\">\n<p style=\"font-size: 18px; font-weight: bold; margin-bottom: 5px;\">Smart Imports<\/p>\n<p style=\"font-size: 14px;\">Import data from CSV\/Excel files and fix errors as you upload your data.<\/p>\n<\/div>\n<\/div>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "x0OCb",
+              "value": "Later",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            },
+            {
+              "id": "SLaJj",
+              "value": "Next",
+              "type": "next",
+              "styleType": "Primary"
+            }
+          ],
+          "customStyle": {
+            "classes": "",
+            "width": "450"
+          },
+          "highlight": true,
+          "positionType": "element",
+          "position": "right",
+          "progressOnClick": "button",
+          "element": "#item--import"
+        },
+        {
+          "id": 646280,
+          "name": "01HWAAZ9F4MNBCC4V5VX5VA1KB",
+          "title": "Invite",
+          "publicTitle": true,
+          "type": "pointer",
+          "content": "<p><span style=\"color: #172b4d; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif; letter-spacing: -0.07px; white-space-collapse: preserve;\">Invite your colleagues to join the Wave \ud83c\udfc4&zwj;\u2640\ufe0f\ud83c\udfc4&zwj;\u2642\ufe0f! It takes two to tango, so bring them along and enjoy the ride together.<\/span><\/p>",
+          "autoskip": true,
+          "alignment": "right",
+          "surveyData": {
+            "feedback": false
+          },
+          "actions": [
+            {
+              "id": "x0OCb",
+              "value": "Done",
+              "type": "close",
+              "styleType": "Secondary",
+              "cross": false
+            }
+          ],
+          "customStyle": {
+            "classes": "",
+            "width": "450"
+          },
+          "highlight": true,
+          "positionType": "element",
+          "position": "right",
+          "progressOnClick": "button",
+          "element": "#item--invite"
+        }
+      ],
+      "theme": "https:\/\/www.usetiful.com\/theme\/valorx-wave-h1csu.css",
+      "themeSlug": "valorx-wave-h1csu"
+    }
+  ],
+  "licence": "enterprise_offline",
+  "watermark": false,
+  "reportPrivacyMode": 0
+}

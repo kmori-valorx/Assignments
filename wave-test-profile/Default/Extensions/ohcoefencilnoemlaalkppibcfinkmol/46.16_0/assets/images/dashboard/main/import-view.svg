@@ -1,0 +1,18 @@
+<svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="vuesax/bold/cloud">
+<g id="cloud">
+<path id="Vector" d="M24.4941 13.721C24.1938 12.7277 23.6971 11.8614 23.0388 11.1568C22.1956 10.1981 21.0752 9.53971 19.8162 9.25095C19.1809 6.36332 17.4021 4.28422 14.8725 3.51033C12.1235 2.65559 8.93555 3.48723 6.9373 5.57788C5.18162 7.41441 4.60409 9.94398 5.28558 12.6353C2.97547 13.2012 1.83197 15.1302 1.70491 16.9667C1.69336 17.0938 1.69336 17.2093 1.69336 17.3248C1.69336 19.4963 3.11408 21.9334 6.27892 22.1645H18.2684C19.9086 22.1645 21.4794 21.5523 22.6807 20.455C24.5634 18.8032 25.2565 16.2275 24.4941 13.721Z" stroke="url(#paint0_linear_9898_58332)" stroke-width="2.06052"/>
+<path id="Vector 261" d="M13.2406 9.20276L16.7057 12.7568M13.2406 9.20276L9.77539 12.7568M13.2406 9.20276V18.4432" stroke="url(#paint1_linear_9898_58332)" stroke-width="1.57507" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_9898_58332" x1="13.246" y1="3.1781" x2="13.246" y2="22.1644" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CE66F6"/>
+<stop offset="1" stop-color="#7316EF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_9898_58332" x1="13.2406" y1="9.20276" x2="13.2406" y2="18.4432" gradientUnits="userSpaceOnUse">
+<stop stop-color="#CE66F6"/>
+<stop offset="1" stop-color="#7316EF"/>
+</linearGradient>
+</defs>
+</svg>
