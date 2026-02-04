@@ -16,6 +16,7 @@ public class BrowserManager {
         Configuration.browser = "chrome";
         Configuration.headless = false;
         Configuration.timeout = 10000;
+//        Configuration.holdBrowserOpen = true;
         Configuration.browserSize = null;
 
         String profilePath = Paths.get(System.getProperty("user.dir"), "wave-test-profile").toAbsolutePath().toString();

@@ -3,10 +3,13 @@ package com.assignmentwave.tests;
 import com.assignmentwave.base.BaseTest;
 import com.assignmentwave.logging.Log;
 import com.assignmentwave.validators.GridValidator;
+import io.qameta.allure.*;
 import org.apache.logging.log4j.Logger;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
+@Epic("Grid Management")
+@Feature("Field Picker")
 public class GridFieldPickerTest extends BaseTest {
 
     private static final Logger log = Log.getLogger(GridFieldPickerTest.class);
@@ -28,6 +31,9 @@ public class GridFieldPickerTest extends BaseTest {
     }
 
     @Test(dataProvider = "fieldData", priority = 1)
+    @Story("Add fields to grid")
+    @Description("User can add custom fields to the grid view using the field picker")
+    @AllureId("TC-101")
     public void addFieldToGrid(String[] fields) {
 
         log.info("===== START TEST: Add Field(s) =====");
@@ -43,13 +49,16 @@ public class GridFieldPickerTest extends BaseTest {
         fieldPickerPage.verifyFieldPickerClosed();
 
         for (String field : fields) {
-            GridValidator.verifyFieldPresent(field);
+            GridValidator.verifyFieldIsPresent(field);
         }
 
         log.info("===== END TEST: Add Field(s) =====");
     }
 
     @Test(dataProvider = "fieldData", priority = 2)
+    @Story("Remove fields from grid")
+    @Description("User can remove custom fields from the grid view using the field picker")
+    @AllureId("TC-102")
     public void removeFieldFromGrid(String[] fields) {
 
         log.info("===== START TEST: Remove Field(s) =====");
@@ -65,7 +74,7 @@ public class GridFieldPickerTest extends BaseTest {
         fieldPickerPage.verifyFieldPickerClosed();
 
         for (String field : fields) {
-            GridValidator.verifyFieldNotPresent(field);
+            GridValidator.verifyFieldIsNotPresent(field);
         }
 
         log.info("===== END TEST: Remove Field(s) =====");

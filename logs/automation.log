@@ -422,3 +422,709 @@
 [main] INFO  com.assignmentwave.validators.GridValidator - Current grid headers: [TestExcel Name]
 [main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid
 [main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test Age, Test Company, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test Age, Test Company, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test URL, TestExcel Name, Test Progress]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test URL, TestExcel Name, Test Progress]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already unchecked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already unchecked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test MatureFF, Test Currency, Test Email]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test Gender, Test MatureFF, Test Description, Test Currency, Test Email, TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test License, Test Mature, Test Name, Test PhoneNO, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test Gender, Test MatureFF, Test Description, Test Currency, Test Email, TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test License, Test Mature, Test Name, Test PhoneNO, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test MatureFF, Test Description, Test Currency, Test Email]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test Gender, Test MatureFF, Test Description, Test Currency, Test Email, TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test License, Test Mature, Test Name, Test PhoneNO, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test Gender, Test MatureFF, Test Description, Test Currency, Test Email, TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test License, Test Mature, Test Name, Test PhoneNO, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is unchecked → checking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as CHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test Currency, Test Email, Test MatureFF, Test Description, Test Gender, Test License, Test Mature, Test Name, Test PhoneNO, Test URL, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox verified as UNCHECKED
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test Gender, Test MatureFF, Test Description, Test Currency, Test Email, TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test License, Test Mature, Test Name, Test PhoneNO, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - All grid headers: [Test Gender, Test MatureFF, Test Description, Test Currency, Test Email, TestExcel Name, Test Progress, Test AgeFF, Test Amount, Test BirthDate, Test License, Test Mature, Test Name, Test PhoneNO, Test URL]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid (as expected)
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====

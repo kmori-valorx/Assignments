@@ -32,6 +32,13 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
+
+# Chrome / Selenium / Selenide browser profiles
+wave-test-profile/
+**/Default/Cache/
+**/Default/IndexedDB/
+**/Default/Extensions/
+
 ### VS Code ###
 .vscode/
 

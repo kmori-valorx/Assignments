@@ -4,16 +4,13 @@ import com.assignmentwave.logging.Log;
 import com.codeborne.selenide.SelenideElement;
 import org.apache.logging.log4j.Logger;
 
+import static com.codeborne.selenide.Condition.selected;
+
 public class ActionUtils {
 
     private static final Logger log = Log.getLogger(ActionUtils.class);
 
     private ActionUtils() {}
-
-//    public static void click(SelenideElement element) {
-//        log.info("Clicking on element");
-//        element.scrollTo().click();
-//    }
 
     public static boolean isChecked(SelenideElement checkbox) {
         boolean checked = checkbox.isSelected();
@@ -28,6 +25,8 @@ public class ActionUtils {
         } else {
             log.info("Checkbox already checked → skipping");
         }
+        checkbox.shouldBe(selected);
+        log.info("Checkbox verified as CHECKED");
     }
 
     public static void uncheck(SelenideElement checkbox) {
@@ -37,5 +36,7 @@ public class ActionUtils {
         } else {
             log.info("Checkbox already unchecked → skipping");
         }
+        checkbox.shouldNotBe(selected);
+        log.info("Checkbox verified as UNCHECKED");
     }
 }
